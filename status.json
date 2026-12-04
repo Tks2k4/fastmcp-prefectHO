@@ -1,7 +1,7 @@
 {
   "schema": "fastmcp-maintenance/1",
   "publisher": "fastmcp-actions",
-  "as_of": "2026-12-04T21:18:37Z",
+  "as_of": "2026-12-04T22:48:38Z",
   "automations": [
     {
       "id": "issue-link-gate",
@@ -14,7 +14,7 @@
       "evidence_url": "https://github.com/PrefectHQ/fastmcp/actions/workflows/require-issue-link.yml",
       "window": "7d",
       "counts": {
-        "passed": 73,
+        "passed": 75,
         "blocked": 85
       },
       "daily": [
@@ -56,9 +56,68 @@
         },
         {
           "day": "2026-12-04",
-          "succeeded": 39,
+          "succeeded": 41,
           "failed": 0,
           "blocked": 2
+        }
+      ]
+    },
+    {
+      "id": "approve-contributor-ci",
+      "name": "contributor CI approval",
+      "what": "approves the CI GitHub holds for first-time contributors, unless the PR is a draft or changes anything under .github/",
+      "cadence": "every 30 minutes",
+      "runs_on": "github-actions",
+      "state": "ok",
+      "last_ok_day": "2026-12-04",
+      "evidence_url": "https://github.com/PrefectHQ/fastmcp/actions/workflows/approve-contributor-ci.yml",
+      "window": "7d",
+      "counts": {
+        "succeeded": 34,
+        "failed": 1
+      },
+      "daily": [
+        {
+          "day": "2026-11-28",
+          "succeeded": 0,
+          "failed": 0,
+          "blocked": 0
+        },
+        {
+          "day": "2026-11-29",
+          "succeeded": 0,
+          "failed": 0,
+          "blocked": 0
+        },
+        {
+          "day": "2026-11-30",
+          "succeeded": 0,
+          "failed": 0,
+          "blocked": 0
+        },
+        {
+          "day": "2026-12-01",
+          "succeeded": 0,
+          "failed": 0,
+          "blocked": 0
+        },
+        {
+          "day": "2026-12-02",
+          "succeeded": 0,
+          "failed": 0,
+          "blocked": 0
+        },
+        {
+          "day": "2026-12-03",
+          "succeeded": 0,
+          "failed": 0,
+          "blocked": 0
+        },
+        {
+          "day": "2026-12-04",
+          "succeeded": 34,
+          "failed": 1,
+          "blocked": 0
         }
       ]
     },
@@ -428,7 +487,7 @@
       "window": "7d",
       "counts": {
         "succeeded": 84,
-        "failed": 70
+        "failed": 71
       },
       "daily": [
         {
@@ -470,7 +529,7 @@
         {
           "day": "2026-12-04",
           "succeeded": 21,
-          "failed": 2,
+          "failed": 3,
           "blocked": 0
         }
       ]
@@ -724,7 +783,7 @@
   "attention": {
     "schema": "fastmcp-attention/1",
     "repo": "PrefectHQ/fastmcp",
-    "as_of": "2026-12-04T21:17:46.287125+00:00",
+    "as_of": "2026-12-04T22:47:48.804085+00:00",
     "profile": "public-issue-signals",
     "judge": "jev",
     "assessment_model": "jev:jev-latest",
